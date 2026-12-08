@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-removal-timing-before-events",
+      "title": "전주 편평사마귀, 결혼식·졸업사진·면접 같은 중요한 일정 전에는 언제 제거하면 좋을까요?",
+      "category": "편평사마귀",
+      "cardSummary": "연말 모임, 졸업·입학 사진, 결혼식, 면접처럼 날짜가 정해진 일정이 있다면 회복 기간과 남는 붉은기를 고려해 행사일에서 거꾸로 계산해 제거 시기를 잡는 것이 좋습니다.",
+      "image": "assets/images/doctor-heo.jpg",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09"
+    },
+    {
       "slug": "flat-wart-foundation-concealer-makeup-tools-hygiene",
       "title": "전주 편평사마귀, 파운데이션·컨실러로 가려도 되고 퍼프·브러시는 어떻게 관리할까요?",
       "category": "편평사마귀",
