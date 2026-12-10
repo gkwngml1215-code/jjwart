@@ -8,9 +8,15 @@
   </url>
   <url>
     <loc>https://jjhoowart.co.kr/columns.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jjhoowart.co.kr/columns/flat-wart-spontaneous-regression-wait-or-treat.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jjhoowart.co.kr/columns/flat-wart-removal-timing-before-events.html</loc>
