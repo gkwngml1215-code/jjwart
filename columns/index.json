@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "nose-ala-flat-wart-glasses-nose-blowing-squeezing",
+      "title": "전주 코·콧볼 편평사마귀, 안경 코받침이나 피지 짜는 습관과 관련이 있을까요?",
+      "category": "편평사마귀",
+      "cardSummary": "안경 코받침이 누르는 자리, 감기철에 자주 푸는 코, 블랙헤드를 짜는 손톱은 코와 콧볼 피부에 작은 틈을 만들어 편평사마귀가 자리 잡거나 번지는 길이 될 수 있습니다. 코 부위 돌기의 구분 기준과 치료 시 고려점을 정리했습니다.",
+      "image": "assets/images/doctor-heo.jpg",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14"
+    },
+    {
       "slug": "flat-wart-spontaneous-regression-wait-or-treat",
       "title": "전주 편평사마귀, 저절로 없어지기도 하는데 그냥 지켜봐도 될까요?",
       "category": "편평사마귀",
