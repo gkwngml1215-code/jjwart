@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "many-flat-warts-one-session-or-staged-plan",
+      "title": "전주 편평사마귀가 수십 개로 늘었을 때, 한 번에 제거하나요 나눠서 진행하나요?",
+      "category": "편평사마귀",
+      "cardSummary": "얼굴과 목에 편평사마귀가 수십 개로 늘었다면 한 번에 모두 정리할지, 부위를 나눠 여러 번에 걸쳐 진행할지 고민하게 됩니다. 부위·개수·깊이·회복 기간·생활 일정에 따라 치료 계획을 나누는 기준을 정리했습니다.",
+      "image": "assets/images/doctor-heo.jpg",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16"
+    },
+    {
       "slug": "nose-ala-flat-wart-glasses-nose-blowing-squeezing",
       "title": "전주 코·콧볼 편평사마귀, 안경 코받침이나 피지 짜는 습관과 관련이 있을까요?",
       "category": "편평사마귀",
