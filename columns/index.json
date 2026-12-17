@@ -3,6 +3,15 @@
   "about": "원장 컬럼 목록의 원본입니다. 관리 도구가 발행할 때 이 파일을 먼저 읽고 파일명(slug) 기준으로 병합합니다. 직접 고칠 때는 다른 글이 빠지지 않게 주의하세요.",
   "columns": [
     {
+      "slug": "flat-wart-treatment-other-skin-care-cosmetic-procedure-timing",
+      "title": "전주 편평사마귀 치료 중, 피부관리실 관리나 다른 미용 시술은 언제 받아도 될까요?",
+      "category": "편평사마귀",
+      "cardSummary": "편평사마귀 치료 기간에 피부관리실 관리, 레이저토닝, 보톡스·필러, 왁싱·속눈썹 연장 같은 관리를 언제 받아도 되는지 궁금해하시는 분이 많습니다. 치료와 다른 관리의 순서와 간격을 잡는 기준을 정리했습니다.",
+      "image": "assets/images/doctor-heo.jpg",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
       "slug": "many-flat-warts-one-session-or-staged-plan",
       "title": "전주 편평사마귀가 수십 개로 늘었을 때, 한 번에 제거하나요 나눠서 진행하나요?",
       "category": "편평사마귀",
